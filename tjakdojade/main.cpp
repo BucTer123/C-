@@ -76,7 +76,9 @@ void wielkopolska() {
 		std::cout << "	224: From Rondo Lawickich Wydm To Boranta (33 stops)" << std::endl;
 		std::cout << "	226: From Poznan Glowny To Poznan Glowny (56 stops)" << std::endl;
 		std::cout << "	227: From Kozleglowny/Osiedle Lesne To Rondo Rataje (15 stops)" << std::endl;
-		std::cout << "	321: From Uniji Lubelskiej To Wroclawska (18 stops)" << std::endl;
+		std::cout << "	231: From Uniji Lubelskiej To Wroclawska (18 stops)" << std::endl;
+		std::cout << "	250: From Gorczyn PKM To Gluchowo/Stawna (42 stops)" << std::endl;
+		std::cout << "	252: From Rondo Srodka To Przebedowo/Petla (42 stops)" << std::endl;
 	} 
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
