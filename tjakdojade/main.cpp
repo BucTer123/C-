@@ -121,6 +121,13 @@ void wielkopolska() {
 		std::cout << "Trams: " << std::endl;
 		std::cout << "	There is no tram in Mosina" << std::endl;
 	}
+	else if (twiekopolska == "koscian") {
+		std::cout << "Buses: " << std::endl;
+		std::cout << "	1: From Ul.Dworcowa To Ul.Dworcowa (22 stops)" << std::endl;
+		std::cout << "	2: From Ul.Dworcowa To Ul.Dworcowa (37 stops)" << std::endl;
+		std::cout << "Tram: " << std::endl;
+		std::cout << "	There is no trams in Koscian" << std::endl;
+	}
 }
 void dolyslask() {
 	std::cout << "/* DOLNY SLASK! */" << std::endl;
