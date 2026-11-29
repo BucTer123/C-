@@ -157,7 +157,7 @@ void wielkopolska() {
 		std::cout << "	There is no tram in Kalisz" << std::endl;
 	}
 }
-void dolyslask() {
+void dolnyslask() {
 	std::cout << "/* DOLNY SLASK! */" << std::endl;
 	std::cout << "Write name of city/town in dolnyslask :";
 	std::string tdolnyslask;
@@ -174,7 +174,9 @@ int main() {
 	if (name == "wielkopolska") {
 		wielkopolska();
 	}
-	else if (name == "dolnyslask");
+	else if (name == "dolnyslask") {
+		dolnyslask();
+	}
 	else if (name == "pomorkie");
 	else if (name == "mazowieckie");
 }
