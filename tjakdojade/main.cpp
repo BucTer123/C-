@@ -128,6 +128,34 @@ void wielkopolska() {
 		std::cout << "Tram: " << std::endl;
 		std::cout << "	There is no trams in Koscian" << std::endl;
 	}
+	else if (twiekopolska == "kalisz") {
+		std::cout << "Buses: " << std::endl;
+		std::cout << "	1: From Poznanska Kampus UK To Lesna Winiary Petla (35 stops)" << std::endl;
+		std::cout << "	1A: From Poznanska Kampus UK Petla To Opatowek (35 stops)" << std::endl;
+		std::cout << "	3: From Wyszynskiego Sloneczna To Elektryczna Prat & Whitney (23 stops)" << std::endl;
+		std::cout << "	3A: From Wyszynskiego Sloneczna To Szale Petla (32 stops)" << std::endl;
+		std::cout << "	3B: From Wyszynskiego Sloneczna To Wolica Szpital (30 stops)" << std::endl;
+		std::cout << "	4: From Wyszynskiego Sloneczna To Wyszynskiego Sloneczna (49 stops)" << std::endl;
+		std::cout << "	5: From Metalowcow Petla To Godebskiego Petla (29 stops)" << std::endl;
+		std::cout << "	6: From Elektryczna Prat & Whitney To Pucka Szpital (32 stops)" << std::endl;
+		std::cout << "	7: From Elektryczna Prat & Whitney To Majkowska Medix (22 stops)" << std::endl;
+		std::cout << "	8: From Biskupice To Wal Bernardyski Bazancia (23 stops) " << std::endl;
+		std::cout << "	9: From Wyszynskiego Sloneczna To Lesna Winiary Petla (35 stops)" << std::endl;
+		std::cout << "	N1: From Wyszynskiego Sloneczna To Lubelska Winiary (25 stops)" << std::endl;
+		std::cout << "	11: From Wyszynskiego Sloneczna To Lesna Winiary Petla (27 stops)" << std::endl;
+		std::cout << "	12: From Wyszynskiego Sloneczna To Poznanska Cmentarz Komunalny Petla (23 stops)" << std::endl;
+		std::cout << "	12K: From Wyszynskiego Sloneczna To Koscielna Wies Petla (25 stops)" << std::endl;
+		std::cout << "	13: From Batalionow Chlopskich To Godebskiego Petla (25 stops)" << std::endl;
+		std::cout << "	14: From Wyszynskiego Sloneczna To Wyszynskiego Sloneczna (49 stops)" << std::endl;
+		std::cout << "	16: From Wyszynskiego Sloneczna To Wal Bernardynski Bazancia (24 stops)" << std::endl;
+		std::cout << "	17: From Wal Bernardynski Bazancia To Biskupice (22 stops)" << std::endl;
+		std::cout << "	18: From Wyszynskiego Sloneczna To Kolonia Skarszewek OSP (27 stops)" << std::endl;
+		std::cout << "	19: From Wal Bernardynski Bazancia To Skalmierzyce (29 stops)" << std::endl;
+		std::cout << "	21: From Rajkowska Petla To Rajkowska Petla (25 stops)" << std::endl;
+		std::cout << "	22: From Wyszynskiego Sloneczna To Szlak Bursztynowy Zwirki i Wigury (22 stops)" << std::endl;
+		std::cout << "Trams: " << std::endl;
+		std::cout << "	There is no tram in Kalisz" << std::endl;
+	}
 }
 void dolyslask() {
 	std::cout << "/* DOLNY SLASK! */" << std::endl;
