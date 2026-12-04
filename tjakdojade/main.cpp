@@ -83,6 +83,7 @@ void wielkopolska() {
 		std::cout << "	257: From Junikowo To Dopiewo/Dworzec Kolejowy (27 stops)" << std::endl;
 		std::cout << "	258: From Poznan Glowny To Tarnowo pdg/Centrum (44 stops)" << std::endl;
 		std::cout << "	312: From Rondo Srodka To Promnice/Klonowa (33 stops)" << std::endl;
+		std::cout << "	320: From Kicin/Petla To Rondo Srodka (16 stops)" << std::endl;
 	} 
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
