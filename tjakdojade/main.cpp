@@ -85,6 +85,7 @@ void wielkopolska() {
 		std::cout << "	312: From Rondo Srodka To Promnice/Klonowa (33 stops)" << std::endl;
 		std::cout << "	320: From Kicin/Petla To Rondo Srodka (16 stops)" << std::endl;
 		std::cout << "	321: From Kicin/Petla To Wrzoska Szpitale (18 stops)" << std::endl;
+		std::cout << "	322: From Czerwonak/Cmentarz To Piatkowska (17 stops)" << std::endl;
 	} 
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
