@@ -92,6 +92,8 @@ void wielkopolska() {
 		std::cout << "	348: From Osiedle Sobielskiego To Przebedowo/Petla (34 stops)" << std::endl;
 		std::cout << "	381: From Murowana Goslina/Msciszewska SP1 To Zielonka/Petla (11 stops)" << std::endl;
 		std::cout << "	382: From Uchorowo/Petla To Dluga Goslina/Szkola (17 stops)" << std::endl;
+		std::cout << "	383: From Lopuchowo/Szkola To Glebocko/Zacisze (4 stops)" << std::endl;
+		std::cout << "	384: From Plawno/Petla To Murowana Goslina/Szkola (15 stops)" << std::endl;
 	} 
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
