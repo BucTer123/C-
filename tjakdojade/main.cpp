@@ -96,6 +96,7 @@ void wielkopolska() {
 		std::cout << "	384: From Plawno/Petla To Murowana Goslina/Szkola (15 stops)" << std::endl;
 		std::cout << "	388: From Czerwonak/PKM To Debogora/Dabrowki (25 stops)" << std::endl;
 		std::cout << "	390: From Uchorowo/Petla To Murowana Goslina/Lesna (13 stops)" << std::endl;
+		std::cout << "	391: From Murowana Goslina/PKM To Msciszewo/Gorka (11 stops)" << std::endl;
 	} 
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
