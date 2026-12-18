@@ -98,7 +98,8 @@ void wielkopolska() {
 		std::cout << "	390: From Uchorowo/Petla To Murowana Goslina/Lesna (13 stops)" << std::endl;
 		std::cout << "	391: From Murowana Goslina/PKM To Msciszewo/Gorka (11 stops)" << std::endl;
 		std::cout << "	392: From Owinska/PKM To Potasze/Jodlowa (8 stops)" << std::endl;
-	} 
+		std::cout << "	393: From Murowana Goslina/Lesna To Lopuchowko/Petla (12 stops)" << std::endl;
+	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
 		std::cout << "	1: From Rawicz To Zolednica (19 stops)" << std::endl;
