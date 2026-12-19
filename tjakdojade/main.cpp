@@ -114,6 +114,7 @@ void wielkopolska() {
 		std::cout << "	425: From Zalasewo/Osiedle Lesne To Franowo (15 stops)" << std::endl;
 		std::cout << "	431: From Kleszczewo/Park To Rondo Rataje (26 stops)" << std::endl;
 		std::cout << "	432: From Rondo Rataje To Kleszczewo/Park (26 stops)" << std::endl;
+		std::cout << "	433: From Rondo Rataje To Gowarzewo/Czeresniowa (20 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
