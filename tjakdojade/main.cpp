@@ -105,6 +105,7 @@ void wielkopolska() {
 		std::cout << "	397: From Bolechowo-Os./PKM To Biedrusko/Park (2 stops)" << std::endl;
 		std::cout << "	399: From Murowana Goslina/PKM To Rogozna/Kosciuszki Rondo (12 stops)" << std::endl;
 		std::cout << "	400: From Rondo Osiedle Raczynskiego To Rondo Osiedle Raczynskiego (33 stops)" << std::endl;
+		std::cout << "	401: From Rondo Srodka To Dworzec Osiedle Kosciuszkowcow (12 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
