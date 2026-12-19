@@ -102,6 +102,9 @@ void wielkopolska() {
 		std::cout << "	394: From Miekowo/Stokrotkowa To Czerwonak/PKM (5 stops)" << std::endl;
 		std::cout << "	395: From Plawno/Petla To Murowana Goslina/Lesna (14 stops)" << std::endl;
 		std::cout << "	396: From Kozieglowy/Szkola To Potasze/Jodlowa (24 stops)" << std::endl;
+		std::cout << "	397: From Bolechowo-Os./PKM To Biedrusko/Park (2 stops)" << std::endl;
+		std::cout << "	399: From Murowana Goslina/PKM To Rogozna/Kosciuszki Rondo (12 stops)" << std::endl;
+		std::cout << "	400: From Rondo Osiedle Raczynskiego To Rondo Osiedle Raczynskiego (33 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
