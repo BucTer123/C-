@@ -109,6 +109,7 @@ void wielkopolska() {
 		std::cout << "	405: From Rondo Srodka To Rynek Swarzedz (12 stops)" << std::endl;
 		std::cout << "	406: From CH Jasin To Rondo Srodka (15 stops)" << std::endl;
 		std::cout << "	407: From Rondo Srodka To Rabowicka/Petla (14 stops)" << std::endl;
+		std::cout << "	412: From Swarzedz/Wezel Przesiadkowy To Rondo Srodka (17 stops)" << std::endl;
 		
 	}
 	else if (twielkopolska == "rawicz") {
