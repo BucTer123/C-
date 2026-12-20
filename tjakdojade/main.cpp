@@ -116,7 +116,7 @@ void wielkopolska() {
 		std::cout << "	432: From Rondo Rataje To Kleszczewo/Park (26 stops)" << std::endl;
 		std::cout << "	433: From Rondo Rataje To Gowarzewo/Czeresniowa (20 stops)" << std::endl;
 		std::cout << "	460: From Dworzec PKP 2 To Dworzec PKP 2 (18 stops)" << std::endl;
-		
+		std::cout << "	461: From Dworzec PKP 1 To Dworzec PKP 1 (23 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
