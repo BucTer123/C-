@@ -197,7 +197,7 @@ void wielkopolska() {
 		std::cout << "	M-2: From Krotoszyn, ul.Mickiewicza I To Krotoszyn, ul.Maly Rynek (31 stops)" << std::endl;
 		std::cout << "	M-1: From Krotoszyn, ul.Mickiewicza I To Krotoszyn, ul.Florianska (30 stops)" << std::endl;
 		std::cout << "	J: From Jarocin, Moniuszki-Zajezdnia To Krotoszyn, ul.Maly Rynek (50 stops)" << std::endl;
-		std::cout << "	J(2): From Krotoszyn, ul.Frabryczna VII To Jarocin, Moniuszki-Zajezdnia (47 stops)" << std::endl;
+		std::cout << "	1: From Krotoszyn, ul.Fabryczna VII To Cieszkow, Rynek (12 stops)" << std::endl;
 	}
 }
 void dolnyslask() {
