@@ -124,6 +124,14 @@ void wielkopolska() {
 		std::cout << "	484: From Swarzedz/Wezel Przesiadkowy To Osiedle Lesne (14 stops)" << std::endl;
 		std::cout << "	485: From Swarzedz/Wezel Przesiadkowy To Jerzykowo/Plac Piastowski (14 stops)" << std::endl;
 		std::cout << "	486: From Siekierki/Petla To Swarzedz/Wezel Przesiadkowy (19 stops)" << std::endl;
+		std::cout << "	488: From Kleszczewo/Park To Kleszczewo/Park (19 stops)" << std::endl;
+		std::cout << "	489: From Kleszczewo/Park To Swarzedz/Wezel Przesiadkowy (25 stops)" << std::endl;
+		std::cout << "	490: From Swarzedz/Wezel Przesiadkowy To Swarzedz/Wezel Przesiadkowy (7 stops)" << std::endl;
+		std::cout << "	491: From Dworzec/Osiedle Kosciuszkowcow To Swarzedz/Wezel Przesiadkowy (11 stops)" << std::endl;
+		std::cout << "	492: From Kobylnica/Wezel To Uzarzewo/Petla (4 stops)" << std::endl;
+		std::cout << "	493: From Karlowice/Petla To Kobylnica/Wezel (7 stops)" << std::endl;
+		std::cout << "	494: From Garby Male/Petla To Kobylnica/Stacja PKP (20 stops)" << std::endl;
+		std::cout << "	497: From Kruszewnia To Osiedle Lesne (13 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
