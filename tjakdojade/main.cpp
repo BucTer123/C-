@@ -122,6 +122,8 @@ void wielkopolska() {
 		std::cout << "	464: From Dworzec PKP 1 To Siedlec / 92 (14 stops)" << std::endl;
 		std::cout << "	465: From SP nr 2 I To Dworzec PKP 2 (13 stops)" << std::endl;
 		std::cout << "	484: From Swarzedz/Wezel Przesiadkowy To Osiedle Lesne (14 stops)" << std::endl;
+		std::cout << "	485: From Swarzedz/Wezel Przesiadkowy To Jerzykowo/Plac Piastowski (14 stops)" << std::endl;
+		std::cout << "	486: From Siekierki/Petla To Swarzedz/Wezel Przesiadkowy (19 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
