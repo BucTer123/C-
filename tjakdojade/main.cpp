@@ -119,6 +119,7 @@ void wielkopolska() {
 		std::cout << "	461: From Dworzec PKP 1 To Dworzec PKP 1 (23 stops)" << std::endl;
 		std::cout << "	462: From Dworzec PKP 1 To Dworzec PKP 2 (10 stops)" << std::endl;
 		std::cout << "	463: From Dworzec PKP 2 To Dworzec PKP 2 (9 stops)" << std::endl;
+		std::cout << "	464: From Dworzec PKP 1 To Siedlec / 92 (14 stops)" << std::endl;
 		
 	}
 	else if (twielkopolska == "rawicz") {
