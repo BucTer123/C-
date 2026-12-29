@@ -132,6 +132,8 @@ void wielkopolska() {
 		std::cout << "	493: From Karlowice/Petla To Kobylnica/Wezel (7 stops)" << std::endl;
 		std::cout << "	494: From Garby Male/Petla To Kobylnica/Stacja PKP (20 stops)" << std::endl;
 		std::cout << "	497: From Kruszewnia To Osiedle Lesne (13 stops)" << std::endl;
+		std::cout << "	498: From Swarzedz/Wezel Przesiadkowy To Kruszewnia (15 stops)" << std::endl;
+		std::cout << "	499: From Osiedle Lesne To Dworzec/Osiedle Kosciuszkowcow (23 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
