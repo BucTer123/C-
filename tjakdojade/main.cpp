@@ -134,6 +134,27 @@ void wielkopolska() {
 		std::cout << "	497: From Kruszewnia To Osiedle Lesne (13 stops)" << std::endl;
 		std::cout << "	498: From Swarzedz/Wezel Przesiadkowy To Kruszewnia (15 stops)" << std::endl;
 		std::cout << "	499: From Osiedle Lesne To Dworzec/Osiedle Kosciuszkowcow (23 stops)" << std::endl;
+		std::cout << "	501: From Blazejewo/Osiedle Przylesie To Rondo Rataje (14 stops)" << std::endl;
+		std::cout << "	502: From Rondo Rataje To Blazejewo/Osiedle Przylesie (34 stops)" << std::endl;
+		std::cout << "	503: From Rondo Rataje To Szczodrzykowo/Szkola (17 stops)" << std::endl;
+		std::cout << "	511: From Kamionki/Klonowa To Rondo Rataje (36 stops)" << std::endl;
+		std::cout << "	512: From Borowiec/Szkola To Rondo Rataje (36 stops)" << std::endl;
+		std::cout << "	527: From From Kamionki/Petla To Staroleka PKM (32 stops)" << std::endl;
+		std::cout << "	560: From Zaniemysl/Kosciol To Rondo Rataje (27 stops)" << std::endl;
+		std::cout << "	561: From Zaniemysl/Kosciol To Rondo Rataje (22 stops)" << std::endl;
+		std::cout << "	580: From Kornik/Plac Niepodleglosci To Kornik/Plac Niepodleglosci (20 stops)" << std::endl;
+		std::cout << "	582: From Kornik/Szkola nr 1 To Sroda Wielkopolska/Dworzec PKS (12 stops)" << std::endl;
+		std::cout << "	590: From Szczodrzykowo/Kornik PKM To Kornik/Plac Niepodleglosci (6 stops)" << std::endl;
+		std::cout << "	591: From Szczodrzykowo/Szkola To Kromolice/Petla (7 stops)" << std::endl;
+		std::cout << "	592: From Kornik/Plac Niepodleglosci To Robakowo/Szkola (15 stops)" << std::endl;
+		std::cout << "	593: From Kamionki/Szkola To Borowiec/Szkola (9 stops)" << std::endl;
+		std::cout << "	594: From Szczytniki/Petla To Kamionki/Szkola (8 stops)" << std::endl;
+		std::cout << "	595: From Kornik/Szkola nr 1 To Kornik/Szkola nr 1 (41 stops)" << std::endl;
+		std::cout << "	596: From Kornik/Szkola nr 1 To Czolowo/Wies (10 stops)" << std::endl;
+		std::cout << "	598: From Kornik/Reja To Czmon/Cwierkowa (14 stops)" << std::endl;
+		std::cout << "	599: From Kornik/Plac Niepodleglosci To Szczytniki/Petla (9 stops)" << std::endl;
+		std::cout << "	602: From Leczyca/Dworcowa To Debiec PKM (10 stops)" << std::endl;
+		std::cout << "	603: From Garbary PKM To Leczyca/Dworcowa (20 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
