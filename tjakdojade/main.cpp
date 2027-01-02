@@ -155,6 +155,8 @@ void wielkopolska() {
 		std::cout << "	599: From Kornik/Plac Niepodleglosci To Szczytniki/Petla (9 stops)" << std::endl;
 		std::cout << "	602: From Leczyca/Dworcowa To Debiec PKM (10 stops)" << std::endl;
 		std::cout << "	603: From Garbary PKM To Leczyca/Dworcowa (20 stops)" << std::endl;
+		std::cout << "	610: From Gorczyn PKM To Debiec PKM (31 stops)" << std::endl;
+		std::cout << "	611: From Debiec PKM To Sycowska/Centrum Handlowe (12 stops)" << std::endl;
 	}
 	else if (twielkopolska == "rawicz") {
 		std::cout << "Buses: " << std::endl;
